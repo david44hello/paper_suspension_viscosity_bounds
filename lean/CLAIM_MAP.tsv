@@ -1,0 +1,137 @@
+paper_claim	paper_section	lean_declaration	scope_class	scope_notes	comparator
+Theorem 1 (i), Eq. (2.2), rate of change of the free energy	Section 2.2	SuspensionViscosity.BrownianState.thm1_i_freeEnergy	PROVED GIVEN	Weak form of the Smoluchowski equation. The stress power is Eq. (3.1) by definition. The divergence theorem and Reynolds' transport theorem on the moving admissible set, with the affine normal speed at contact (see thm1_contact_speed), are fields of BrownianState. The drift is of class C1 up to contact.	yes
+Theorem 1 (i), Eq. (2.3), viscosity and entropy production	Section 2.2	SuspensionViscosity.BrownianState.thm1_i_partition	PROVED GIVEN	The time averages exist and the free energy does not grow on average, as in the paper. The divergence theorem and Reynolds' transport theorem on the moving admissible set, with the affine normal speed at contact (see thm1_contact_speed), are fields of BrownianState. The drift is of class C1 up to contact.	yes
+Theorem 1 (i), floor of the high-frequency viscosity in model (a)	Section 2.2	SuspensionViscosity.BrownianState.thm1_i_highFrequency	PROVED	Every periodic arrangement of force- and torque-free no-slip spheres.	yes
+Theorem 1 (i), effective tensor of an arrangement of spheres	Section 2.2	SuspensionViscosity.SphereCell.effective_tensor	PROVED GIVEN	Given existence of the Stokes flows for every strain rate (Lax and Milgram). Five principal viscosities, each at least the harmonic bound.	yes
+Theorem 1 (i), average over rotated strain rates	Section 2.2	SuspensionViscosity.SphereCell.orientation_spheres	PROVED GIVEN	Given the trace bound of Milton and Kohn (1988) for this arrangement, and existence of the Stokes flows. The statement is for one arrangement.	yes
+Theorem 1 (i), zero thermal part of a periodic solution	Section 2.2	SuspensionViscosity.BrownianState.thm1_i_zero	PROVED GIVEN	The entropy production is continuous and periodic in time. The solution is a BrownianState, so the integral theorems and the drift of the first row are among its fields. The proof does not use the integral theorems.	yes
+Theorem 1 (i), zero thermal part under an invariant law	Section 2.2	SuspensionViscosity.thm1_i_zero_invariant	PROVED GIVEN	Expectation of the entropy production under a probability measure on solutions. Each solution is a BrownianState, as in the previous row.	yes
+Theorem 1 (ii), Eq. (2.4), general ceiling for soft particles	Section 2.2	SuspensionViscosity.BrownianState.thm1_ii_soft_general	PROVED	The constants bound the contracted quantities divided by the norm of E. Soft particles. The two integral theorems of BrownianState are proved for them in soft_domain_facts.	yes
+Theorem 1 (ii), Eq. (2.4), form with the Peclet number	Section 2.2	SuspensionViscosity.BrownianState.thm1_ii_peclet_form	PROVED	Simple shear.	yes
+Theorem 1 (ii), Eq. (2.5), virial ceiling for pair potentials	Section 2.2	SuspensionViscosity.BrownianState.thm1_ii_virial	PROVED	Every imposed flow. The lattice sums of the potential and of the virial converge at every configuration, and the sum of the potential may be differentiated term by term. Soft particles. The two integral theorems of BrownianState are proved for them in soft_domain_facts.	yes
+Theorem 1 (ii), Eq. (2.6), pair potentials of finite range	Section 2.2	SuspensionViscosity.BrownianState.thm1_ii_pair	PROVED	Simple shear. The lattice sums converge at every configuration. That they may be differentiated term by term is proved. Soft particles. The two integral theorems of BrownianState are proved for them in soft_domain_facts.	yes
+Theorem 1 (ii), rate of change of the mean potential energy	Section 2.2	SuspensionViscosity.BrownianState.thm1_ii_meanU	PROVED	Soft particles. The two integral theorems of BrownianState are proved for them in soft_domain_facts.	yes
+Theorem 1 (ii), ceiling of second order for continuously differentiable U	Section 2.2	SuspensionViscosity.BrownianState.thm1_ii_soft_square	PROVED	Drift without divergence. The mean potential energy does not grow on average. Soft particles. The two integral theorems of BrownianState are proved for them in soft_domain_facts.	yes
+Theorem 1 (ii), Eq. (2.7), exact identity and density-free ceiling	Section 2.2	SuspensionViscosity.BrownianState.thm1_ii_exact	PROVED	Arbitrary drift in the identity, drift without divergence in the ceiling. Soft particles. The two integral theorems of BrownianState are proved for them in soft_domain_facts.	yes
+Theorem 1 (ii), Eq. (2.8), the constant for a dilute pair	Section 2.2	SuspensionViscosity.thm1_ii_pair_constant	PROVED	Algebra that turns the entropy production per volume into the scaled form.	yes
+Theorem 1 (ii), Eq. (2.8), the two ceilings for a pair	Section 2.2	SuspensionViscosity.thm1_ii_pair_ceiling	PROVED	Hypotheses of the paper on the stationary pair distribution. The distribution is positive, and it and its flux are of class C1.	yes
+Theorem 1 (ii), Eq. (2.8), the limit of strong shear	Section 2.2	SuspensionViscosity.thm1_ii_pair_limit	PROVED	Under the printed condition that g tends to 1 almost everywhere, for distributions as in the previous row.	yes
+Theorem 1, normal speed of a contact face (Section 3, Step 2)	Section 2.2	SuspensionViscosity.BrownianState.thm1_contact_speed	PROVED	By differentiating the contact condition of two spheres. The transport theorem in BrownianState is stated with this speed.	yes
+Theorem 1 (ii), thermal stress power after one integration by parts	Section 2.2	SuspensionViscosity.BrownianState.thm1_ii_split	PROVED GIVEN	The divergence theorem and Reynolds' transport theorem on the moving admissible set, with the affine normal speed at contact (see thm1_contact_speed), are fields of BrownianState. The drift is of class C1 up to contact.	yes
+Theorem 1 (ii), Eq. (2.9), contribution of the contact layer	Section 2.2	SuspensionViscosity.BrownianState.thm1_ii_contact	PROVED GIVEN	The whole thermal part if U and C vanish, zero if the normal contact drift vanishes. The divergence theorem and Reynolds' transport theorem on the moving admissible set, with the affine normal speed at contact (see thm1_contact_speed), are fields of BrownianState. The drift is of class C1 up to contact.	yes
+Theorem 1 (iii), Eq. (2.10), variational principle for weak shear	Section 2.2	SuspensionViscosity.PhaseSlice.thm1_iii_principle	PROVED	Under the printed hypotheses (a) to (d) and boundedness of the shear functional, at one phase of the cell. The mobility may degenerate at contact.	yes
+Theorem 1 (iii), hypothesis (d) in terms of the free energies	Section 2.2	SuspensionViscosity.thm1_iii_freeEnergy	PROVED GIVEN	Reynolds' transport theorem, with the same normal speed, for the partition function of each component. The divergence theorem and Reynolds' transport theorem on the moving admissible set, with the affine normal speed at contact (see thm1_contact_speed), are fields of BrownianState. The drift is of class C1 up to contact.	yes
+Theorem 1 (iii), the reversible stress has no mean over a period	Section 2.2	SuspensionViscosity.thm1_iii_reversible_mean	PROVED	The shift after one period permutes the components and keeps their masses.	yes
+Theorem 1 (iii), average over a period	Section 2.2	SuspensionViscosity.thm1_iii_period_average	PROVED	Under uniform integrability, as printed. Vitali's theorem.	yes
+Theorem 1 (iii), hard spheres in weak shear, 12/5	Section 2.2	SuspensionViscosity.thm1_iii_hard_spheres	PROVED	Primal maximum over continuously differentiable potentials outside the contact sphere that decay like 1/r with gradient like 1/r^2, and the matching dual minimum, for every contact radius b at least a.	yes
+Theorem 1, the integral theorems for soft particles	Section 2.2	SuspensionViscosity.soft_domain_facts	PROVED	Shows that model (b) satisfies the assumptions on the domain.	yes
+Theorem 1 (iii), hypotheses (a) to (d) hold unconditionally for smooth uniformly elliptic soft particles	Section 2.2		not formalized	Section 3, Step 5b. It needs existence of the periodic solution and parabolic estimates that are uniform in the shear rate.	no
+Theorem 2 (i), Eq. (2.11), regularity and finite compliance	Section 2.3	SuspensionViscosity.thm2_i_regular	PROVED		yes
+Theorem 2 (i), exact equilibrium in the lens	Section 2.3	SuspensionViscosity.thm2_i_equilibrium	PROVED	At every point of the lens. The divergence is taken along an orthonormal frame.	yes
+Theorem 2 (i), no traction on the rim	Section 2.3	SuspensionViscosity.thm2_i_rim	PROVED		yes
+Theorem 2 (i), axial forces on the two spheres	Section 2.3	SuspensionViscosity.thm2_i_force	PROVED		yes
+Theorem 2 (i), no torque about the two centers	Section 2.3	SuspensionViscosity.thm2_i_torque	PROVED		yes
+Theorem 2 (i), the pressure cancels from the tangential traction	Section 2.3	SuspensionViscosity.thm2_i_cancellation	PROVED		yes
+Theorem 2 (i), energy density of the stress field	Section 2.3	SuspensionViscosity.thm2_i_energy_density	PROVED	For the surface halfway between the spheres.	yes
+Theorem 2 (ii), Eq. (2.13), force-chain lower bound	Section 2.3	SuspensionViscosity.Network.thm2_ii_network	PROVED	Every weak solution, every finite gap width, all slip lengths, under (H-disj).	yes
+Theorem 2 (ii), the projected resistance	Section 2.3	SuspensionViscosity.projResistance_max	PROVED	Linear algebra, including the condition for a positive bound.	yes
+Theorem 2 (ii), the Moore-Penrose inverse	Section 2.3	SuspensionViscosity.existsUnique_moorePenrose	PROVED	Existence and uniqueness.	yes
+Theorem 2 (ii), one-sided count of edges	Section 2.3	SuspensionViscosity.Network.thm2_ii_maxwell	PROVED		yes
+Theorem 2 (ii), shifted self-edge	Section 2.3	SuspensionViscosity.Network.thm2_ii_selfEdge	PROVED		yes
+Theorem 2 (ii) and Remark 2.2 (i), the count has no converse	Section 2.3	SuspensionViscosity.thm2_ii_no_converse	PROVED	A winding triangle with six gaps and disjoint lenses.	yes
+Theorem 2 (ii), harmonic bound without slip	Section 2.3	SuspensionViscosity.Network.thm2_ii_noslip_floor	PROVED		yes
+Theorem 2 (ii), the harmonic bound fails with slip	Section 2.3	SuspensionViscosity.thm2_ii_slip_counterexample	PROVED	Two unit spheres at distance d with slip length d to the power 5, for all large d.	yes
+Theorem 2 (iii), the three profiles exist	Section 2.3	SuspensionViscosity.Gap.thm2_iii_profiles_exist	PROVED	The cutoff is nonnegative.	yes
+Theorem 2 (iii), Eq. (2.14), Reynolds' law	Section 2.3	SuspensionViscosity.thm2_iii_reynolds	PROVED	Fixed radii (the paper fixes their ratio), gap width to zero, uniform in the rim radius within the printed margin.	yes
+Theorem 2 (iii), Eq. (2.15), Hocking's law	Section 2.3	SuspensionViscosity.thm2_iii_hocking	PROVED	Fixed radii (the paper fixes their ratio) and fixed ratio of slip length and gap width. The cutoff is nonnegative.	yes
+Theorem 2 (iii), fixed equal slip on a fixed lens	Section 2.3	SuspensionViscosity.thm2_iii_fixed_slip	PROVED	The cutoff is nonnegative.	yes
+Theorem 2 (iii), floor from the hoop strain	Section 2.3	SuspensionViscosity.Gap.hoop_floor	PROVED	Every admissible flow around the two spheres.	yes
+Theorem 2 (iii), exact resistance at fixed slip	Section 2.3	SuspensionViscosity.thm2_iii_exact	PROVED	The resistance is the infimum of the dissipation over flows with unit speed of approach.	yes
+Theorem 2 (iii), ceiling for the captured fraction	Section 2.3	SuspensionViscosity.thm2_iii_capture	PROVED	The cutoff is nonnegative.	yes
+Theorem 2 (iii), Vinogradova's permeability	Section 2.3	SuspensionViscosity.thm2_iii_permeability	PROVED	Minimum over the shifted surface.	yes
+Theorem 2 (iii), unequal slip with one sphere without slip	Section 2.3	SuspensionViscosity.thm2_iii_one_slip	PROVED	The cutoff is nonnegative.	yes
+Theorem 2 (iii), unequal slip with two positive slip lengths	Section 2.3	SuspensionViscosity.thm2_iii_two_slip	PROVED	The cutoff is nonnegative.	yes
+Theorem 2 (iv), networks without winding	Section 2.3	SuspensionViscosity.Network.thm2_iv_nonwinding	PROVED		yes
+Theorem 2 (iv), forests	Section 2.3	SuspensionViscosity.Network.thm2_iv_forest	PROVED	A forest is given by an order in which leaves are removed.	yes
+Theorem 2 (iv) and Remark 2.2 (i), kinked and straight chains	Section 2.3	SuspensionViscosity.Network.thm2_iv_chain	PROVED		yes
+Theorem 2 (iv), viscosity of separated clusters	Section 2.3	SuspensionViscosity.thm2_iv_clusters	PROVED	One universal constant for all numbers of spheres, gaps, radii and slip lengths.	yes
+Theorem 3 (i), the splitting of the flow	Section 2.4	SuspensionViscosity.DropCell.thm3_i_superposition	PROVED	Weak solutions. Bubbles are included, with flows continued into them.	yes
+Theorem 3 (i), the splitting exists	Section 2.4	SuspensionViscosity.DropCell.thm3_i_splitting	PROVED GIVEN	Given the flow without surface tension (Lax and Milgram).	yes
+Theorem 3 (i), the splitting is unique	Section 2.4	SuspensionViscosity.DropCell.thm3_i_unique	PROVED	Drops with positive viscosity.	yes
+Theorem 3 (i), the splitting is unique for bubbles	Section 2.4	SuspensionViscosity.DropCell.thm3_i_unique_bubbles	PROVED	Velocities in the matrix. The matrix with all its images is connected, as in the paper.	yes
+Theorem 3 (i), Eq. (2.16), orthogonality and energy identities	Section 2.4	SuspensionViscosity.DropCell.thm3_i_energy	PROVED		yes
+Theorem 3 (i), Eq. (2.17), partition of the viscosity	Section 2.4	SuspensionViscosity.EmulsionHistory.thm3_i_partition	PROVED	The area does not change on average, as printed.	yes
+Theorem 3 (i), floor of Reuss	Section 2.4	SuspensionViscosity.DropCell.thm3_i_reuss	PROVED		yes
+Theorem 3 (i), the five principal viscosities of an emulsion	Section 2.4	SuspensionViscosity.DropCell.thm3_i_effective_tensor	PROVED GIVEN	Given existence of the Stokes flows for every strain rate (Lax and Milgram). Bubbles are included.	yes
+Theorem 3 (i), average over the orientation is the mean of the principal viscosities	Section 2.4	SuspensionViscosity.orientation_average	PROVED	Probability measure on orthogonal matrices that is invariant under rotations from both sides.	yes
+Theorem 3 (i), from the trace bound to the mean	Section 2.4	SuspensionViscosity.mean_ge_of_trace_bound	PROVED	Inequality between the arithmetic and the harmonic mean.	yes
+Theorem 3 (i), Hashin-Shtrikman floor after averaging, one tensor	Section 2.4	SuspensionViscosity.thm3_i_orientation	PROVED GIVEN	Given the trace bound of Milton and Kohn (1988). Two different positive viscosities.	yes
+Theorem 3 (i), Hashin-Shtrikman floor after averaging, one emulsion	Section 2.4	SuspensionViscosity.DropCell.thm3_i_orientation_drops	PROVED GIVEN	Given the trace bound of Milton and Kohn (1988) for this emulsion, and existence of the Stokes flows. All viscosity ratios, bubbles included.	yes
+Theorem 3 (i), Eq. (2.18), variational formula with the curvature	Section 2.4	SuspensionViscosity.DropCell.thm3_i_curvature	PROVED		yes
+Theorem 3 (i), no relaxation flow for constant curvature only	Section 2.4	SuspensionViscosity.DropCell.thm3_i_rest	PROVED GIVEN	Given the lifting of a normal velocity to a divergence-free field (Bogovskii's operator, Galdi 2011). It holds for connected drops.	yes
+Theorem 3 (i), quadratic in the surface tension	Section 2.4	SuspensionViscosity.DropCell.thm3_i_quadratic	PROVED	At fixed geometry.	yes
+Theorem 3 (ii), elliptope of the capillary stress	Section 2.4	SuspensionViscosity.DropCell.thm3_ii_elliptope	PROVED		yes
+Theorem 3 (ii), Eq. (2.19), equal viscosities	Section 2.4	SuspensionViscosity.DropCell.thm3_ii_equal_viscosity	PROVED	At an instant without change of the area.	yes
+Theorem 3 (ii), Eq. (2.20), both phases together	Section 2.4	SuspensionViscosity.DropCell.thm3_ii_beta	PROVED		yes
+Theorem 3 (ii), the limits of the constant do not commute	Section 2.4	SuspensionViscosity.thm3_ii_beta_limits	PROVED		yes
+Theorem 3 (ii), Eq. (2.21), ceiling for the effect of surface tension	Section 2.4	SuspensionViscosity.EmulsionHistory.thm3_ii_ceiling	PROVED	Includes the bound by the area from Remark 2.3.	yes
+Theorem 3 (iii), Eq. (2.22), the constant 25/6 with equality case	Section 2.4	SuspensionViscosity.thm3_iii_ball	PROVED		yes
+Theorem 3 (iii), the constant 25/6 is attained	Section 2.4	SuspensionViscosity.thm3_iii_ball_attained	PROVED		yes
+Theorem 3 (iii), steady drops minimize the dissipation	Section 2.4	SuspensionViscosity.thm3_iii_steady	PROVED		yes
+Theorem 3 (iii), the steady flow is the only minimizer	Section 2.4	SuspensionViscosity.DropCell.thm3_iii_steady_unique	PROVED	Up to a constant velocity, for positive viscosity of the drops.	yes
+Theorem 3 (iii), the only minimizer for bubbles	Section 2.4	SuspensionViscosity.DropCell.thm3_iii_steady_unique_bubbles	PROVED	In the matrix, up to a constant velocity. The matrix with all its images is connected.	yes
+Theorem 3 (iii), flat layers in three dimensions	Section 2.4	SuspensionViscosity.thm3_iii_sheet	PROVED	Periodic weak solution in the unit cube.	yes
+Theorem 3 (iii), Eq. (2.23), the profile of the layers	Section 2.4	SuspensionViscosity.thm3_iii_layers	PROVED		yes
+Theorem 3 (iii) and Remark 2.3, comparison of the formulas	Section 2.4	SuspensionViscosity.thm3_iii_compare	PROVED		yes
+Theorem 4 (i), Eq. (2.24), contacts without friction	Section 2.5	SuspensionViscosity.thm4_i_signorini	PROVED	Every coupled weak solution. The comparison holds with every free flow of the same arrangement.	yes
+Theorem 4 (i), the viscosity with contacts as an extended number	Section 2.5	SuspensionViscosity.thm4_i_contactViscosity	PROVED	Infinite if touching spheres are pushed into each other.	yes
+Theorem 4 (i), Hashin-Shtrikman floor after averaging, one tensor	Section 2.5	SuspensionViscosity.thm4_i_orientation	PROVED GIVEN	Given the trace bound of Milton and Kohn (1988).	yes
+Theorem 4 (i), Hashin-Shtrikman floor after averaging, spheres in contact	Section 2.5	SuspensionViscosity.thm4_i_orientation_contacts	PROVED GIVEN	Given the trace bound of Milton and Kohn (1988) for the arrangement without contact forces, and existence of its Stokes flows. Infeasible orientations count as infinite.	yes
+Theorem 4 (ii), sign of the contact pressure	Section 2.5	SuspensionViscosity.thm4_ii_pressure	PROVED		yes
+Theorem 4 (ii), Eq. (2.25), spectral bounds	Section 2.5	SuspensionViscosity.thm4_ii_spectral	PROVED		yes
+Theorem 4 (ii), Eq. (2.26), Frobenius bounds	Section 2.5	SuspensionViscosity.thm4_ii_frobenius	PROVED		yes
+Theorem 4 (ii), Eq. (2.27), shear stress and normal stress difference	Section 2.5	SuspensionViscosity.thm4_ii_disk	PROVED		yes
+Theorem 4 (ii), the bounds are attained	Section 2.5	SuspensionViscosity.thm4_ii_sharp	PROVED	One contact, for every friction coefficient.	yes
+Theorem 4 (ii), Eq. (2.28), friction certificate	Section 2.5	SuspensionViscosity.thm4_ii_certificate	PROVED		yes
+Theorem 4 (ii), Eq. (2.29), known normal part	Section 2.5	SuspensionViscosity.thm4_ii_fabric	PROVED		yes
+Theorem 4 (ii), second friction certificate	Section 2.5	SuspensionViscosity.thm4_ii_fabric_certificate	PROVED		yes
+Theorem 4 (ii), isotropic normal part	Section 2.5	SuspensionViscosity.thm4_ii_isotropic	PROVED		yes
+Theorem 4 (ii), the isotropic bound is attained	Section 2.5	SuspensionViscosity.thm4_ii_isotropic_sharp	PROVED	Four contacts of equal weight. They are not in equilibrium, as printed.	yes
+Theorem 4 (ii), degenerate families	Section 2.5	SuspensionViscosity.thm4_ii_degenerate	PROVED		yes
+Theorem 4 (iii), Eq. (2.30), partition of the dissipation	Section 2.5	SuspensionViscosity.thm4_iii_partition	PROVED		yes
+Theorem 4 (iii), partition and antisymmetric stresses with rolling couples	Section 2.5	SuspensionViscosity.thm4_iii_rolling	PROVED		yes
+Theorem 4 (iii), the antisymmetric stresses cancel	Section 2.5	SuspensionViscosity.thm4_iii_asymmetry	PROVED		yes
+Theorem 4 (iii), Eq. (2.31), bound by the rotational resistance	Section 2.5	SuspensionViscosity.thm4_iii_torque	PROVED		yes
+Theorem 4 (iii), Eq. (2.31), bound by disjoint shells	Section 2.5	SuspensionViscosity.thm4_iii_shells	PROVED		yes
+Theorem 4 (iii), roughness guarantees the shells	Section 2.5	SuspensionViscosity.thm4_iii_roughness	PROVED		yes
+Theorem 5 (i), orthogonality at almost every instant	Section 2.6	SuspensionViscosity.thm5_i_orthogonal	PROVED	Densities may be zero, so the creeping flow with Re_p = 0 is included.	yes
+Theorem 5 (i), integrated balance of energy (Section 7, Step 1)	Section 2.6	SuspensionViscosity.thm5_i_energy	PROVED GIVEN	Given the formula for the rate of change of the whole kinetic energy (Reynolds' transport theorem and rigid motion), a field of HasStorage. The rest is proved: the power of the upper wall, the work of the collisions, the weight of the bodies, and the balance on every interval.	yes
+Theorem 5 (i), the force of the upper wall	Section 2.6	SuspensionViscosity.thm5_i_wallForce	PROVED	The force that Green's formula assigns to the upper wall exists for every weak solution whose acceleration is integrable against the test flows.	yes
+Theorem 5 (i), Eq. (2.32), splitting of the viscosity and harmonic floor	Section 2.6	SuspensionViscosity.thm5_i_pythagoras	PROVED GIVEN	Given the formula for the rate of change of the whole kinetic energy (Reynolds' transport theorem and rigid motion), a field of HasStorage. The balance of energy is proved from it in thm5_i_energy.	yes
+Theorem 5 (i), what a lower viscosity requires	Section 2.6	SuspensionViscosity.thm5_i_reduction	PROVED GIVEN	Given the formula for the rate of change of the whole kinetic energy (Reynolds' transport theorem and rigid motion), a field of HasStorage. It is asked for both flows. The reference flow may have density zero (Re_p = 0).	yes
+Theorem 5 (i), Hashin-Shtrikman floor in the bulk limit	Section 2.6	SuspensionViscosity.thm5_i_hashin_shtrikman	PROVED GIVEN	Given that the mean Stokes viscosities obey the bound of Hashin and Shtrikman in the limit. The homogenization of the family is part of this hypothesis. Given also the formula for the rate of change of the kinetic energy, as in the row of Eq. (2.32).	yes
+Theorem 5 (ii), Eq. (2.33), dual formula	Section 2.6	SuspensionViscosity.thm5_ii_dual	PROVED	At one instant, for the weak form of the coupled equations. The acceleration is integrable against test fields.	yes
+Theorem 5 (ii), test fields that vanish on the bodies	Section 2.6	SuspensionViscosity.thm5_ii_vanishing_trace	PROVED		yes
+Theorem 5 (iii), optimum over all flows in the shell	Section 2.6	SuspensionViscosity.thm5_iii_shell_optimum	PROVED	No hypotheses beyond positive parameters and L > 1.	yes
+Theorem 5 (iii), the four channels	Section 2.6	SuspensionViscosity.thm5_iii_channels	PROVED		yes
+Theorem 5 (iii), each channel is positive	Section 2.6	SuspensionViscosity.thm5_iii_channels_pos	PROVED		yes
+Theorem 5 (iii), values at L = 2, 4, 8, 20	Section 2.6	SuspensionViscosity.thm5_iii_values	PROVED	To all printed digits.	yes
+Theorem 5 (iii), growth for large shells	Section 2.6	SuspensionViscosity.thm5_iii_asymptote	PROVED		yes
+Theorem 5 (iii), no upper limit for large shells	Section 2.6	SuspensionViscosity.thm5_iii_unbounded	PROVED		yes
+Theorem 5 (iii), bound for one flow	Section 2.6	SuspensionViscosity.thm5_iii_one_flow	PROVED	Error stated in the two dual norms. The acceleration is locally integrable and integrable against test fields.	yes
+Theorem 5 (iii), Eq. (2.34), dilute families	Section 2.6	SuspensionViscosity.thm5_iii_dilute	PROVED	Ordered limit along two filters. The fluid has positive density.	yes
+Theorem 5 (iii), divergence	Section 2.6	SuspensionViscosity.thm5_iii_divergence	PROVED	The hypotheses hold for every L > 1, as printed.	yes
+Corollary 6, symmetric collision stress	Section 2.6	SuspensionViscosity.ShearedCellFlow.cor5_collision_stress	PROVED		yes
+Corollary 6, balance of power	Section 2.6	SuspensionViscosity.ShearedCellFlow.cor5_power	PROVED	The acceleration of the fluctuation is integrable against all periodic fields of class H1.	yes
+Corollary 6, integrated balance of energy	Section 2.6	SuspensionViscosity.ShearedCellFlow.cor5_energy	PROVED GIVEN	Given the formula for the rate of change of the whole kinetic energy (Reynolds' transport theorem and rigid motion), a field of HasStorage.	yes
+Corollary 6, orthogonality	Section 2.6	SuspensionViscosity.ShearedCellFlow.cor5_orthogonal	PROVED		yes
+Corollary 6, Eq. (2.32) in the periodic cell	Section 2.6	SuspensionViscosity.ShearedCellFlow.cor5_pythagoras	PROVED GIVEN	Given the formula for the rate of change of the whole kinetic energy, a field of HasStorage. Bounded storage terms, as printed.	yes
+Corollary 6, Hashin-Shtrikman floor for isotropic periodic states	Section 2.6	SuspensionViscosity.ShearedCellFlow.cor5_hashin_shtrikman	PROVED GIVEN	Given the trace bound of Milton and Kohn (1988) for the frozen Stokes tensor at almost every instant. Isotropic means that its five principal viscosities are equal. The transport formula of HasStorage as in the previous row.	yes
+Corollary 6, Hashin-Shtrikman floor for a rotation-invariant distribution of the geometry	Section 2.6	SuspensionViscosity.cor5_hashin_shtrikman_invariant	PROVED GIVEN	Given the trace bound of Milton and Kohn (1988) for the frozen Stokes tensors at almost every instant, and the transport formula of HasStorage. An ensemble of flows. The mean Stokes tensor does not change under rotations of the strain rate, and the mean over the ensemble and the average over time may be exchanged.	yes
+Corollary 6, Eq. (2.33) in the periodic cell	Section 2.6	SuspensionViscosity.ShearedCellFlow.cor5_dual	PROVED	The maximum is attained. That it is attained only at multiples of the difference is stated for Theorem 5 only.	yes
+Corollary 6, bound for one flow	Section 2.6	SuspensionViscosity.ShearedCellFlow.cor5_one_flow	PROVED		yes
+Corollary 6, Eq. (2.34) in the periodic cell	Section 2.6	SuspensionViscosity.cor5_dilute	PROVED		yes
+Corollary 6, divergence in the periodic cell	Section 2.6	SuspensionViscosity.cor5_divergence	PROVED		yes
+Lemma 7.1, the steady branch and its limits	Section 7	SuspensionViscosity.lem5_midplane	PROVED	Existence, uniqueness near the Stokes flow among flows that are odd about the center of the sphere (the class of the paper's proof), convergence of the convective force and of the spin.	yes
+Lemma 7.1, the hypotheses of Theorem 5 (iii) can hold	Section 7	SuspensionViscosity.lem5_nonvacuous	PROVED	One family for all L > 1, with the divergence along it.	yes
+Numerical tests and comparison with experiments	Section 8		not formalized	Outside the scope of the proofs.	no
